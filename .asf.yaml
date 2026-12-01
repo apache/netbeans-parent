@@ -51,8 +51,8 @@ project:
     committee: netbeans
     name: Apache NetBeans Parent POM
     description: Apache NetBeans Parent POM.
-    homepage: https://bits.netbeans.org/netbeans-parent/
-    download_page: https://bits.netbeans.org/netbeans-parent/download.html
+    homepage: https://netbeans.apache.org/tooling/netbeans-parent
+    download_page:  https://netbeans.apache.org/tooling/netbeans-parent/download.html
     bug_database: https://github.com/apache/netbeans/issues
     mailing_lists: https://netbeans.apache.org/front/main/community/mailing-lists/
     repositories:
