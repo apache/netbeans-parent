@@ -1,0 +1,10 @@
+RewriteEngine on
+
+#LogLevel debug rewrite_module:debug
+
+# Do not rewrite on known folder
+RewriteCond %{REQUEST_URI} !^/tooling/netbeans-parent/master/
+RewriteCond %{REQUEST_URI} !^/tooling/netbeans-parent/netbeans-parent-(.*)/
+
+# Redirect to current (need fix on release)
+RewriteRule ^(.*) /tooling/netbeans-parent/netbeans-parent-6/$1 [R]
